@@ -1,4 +1,4 @@
-#' Identify records from doubtful source (e.g., 'fossil', MachineObservation')
+#' Identify records from doubtful source (e.g., 'fossil')
 #'
 #' This function flags records with an informed basis of records (i.e., the
 #' records type, for example, a specimen, a human observation, or a fossil
